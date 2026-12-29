@@ -1,5 +1,6 @@
 package com.music.ksmusic.ui.lockscreen
 
+import androidx.compose.foundation.Image
 import android.os.Build
 import android.os.Bundle
 import android.text.format.DateFormat
@@ -785,10 +786,11 @@ private fun LockScreenChrome(
                 }
                 QuickAction(
                     icon = painterResource(R.drawable.ic_logo),
-                    iconSize = DpSize(28.dp, 18.dp),
+                    iconSize = DpSize(26.dp, 26.dp),
                     contentDescription = stringResource(R.string.lock_screen_open_app),
                     active = false,
                     haze = haze,
+                    tinted = false,
                     onClick = onOpenApp,
                 )
             }
@@ -1055,6 +1057,7 @@ private fun QuickAction(
     contentDescription: String,
     active: Boolean,
     haze: HazeState,
+    tinted: Boolean = true,
     onClick: () -> Unit,
 ) {
     Box(
@@ -1075,12 +1078,21 @@ private fun QuickAction(
     ) {
         // Dodged into the glass as the card's glyphs are, so the cover's
         // colour comes through. Lit, the torch is solid black on white.
-        Icon(
-            painter = icon,
-            contentDescription = contentDescription,
-            tint = if (active) Color.Black else VibrantChromeInk,
-            modifier = Modifier.size(iconSize).vibrantChrome(!active),
-        )
+        // The app mark keeps its own colours.
+        if (tinted) {
+            Icon(
+                painter = icon,
+                contentDescription = contentDescription,
+                tint = if (active) Color.Black else VibrantChromeInk,
+                modifier = Modifier.size(iconSize).vibrantChrome(!active),
+            )
+        } else {
+            Image(
+                painter = icon,
+                contentDescription = contentDescription,
+                modifier = Modifier.size(iconSize),
+            )
+        }
     }
 }
 

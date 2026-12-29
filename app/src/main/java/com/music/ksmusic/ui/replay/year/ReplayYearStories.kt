@@ -1,5 +1,6 @@
 package com.music.ksmusic.ui.replay.year
 
+import androidx.compose.foundation.Image
 import androidx.compose.runtime.snapshotFlow
 import com.music.ksmusic.ui.haptics.Haptic
 import com.music.ksmusic.ui.haptics.rememberHaptics
@@ -443,11 +444,10 @@ private fun YearChrome(
                 color = Color.White,
                 modifier = Modifier.weight(1f),
             )
-            Icon(
+            Image(
                 painter = painterResource(R.drawable.ic_logo),
                 contentDescription = null,
-                tint = Color.White.copy(alpha = 0.9f),
-                modifier = Modifier.size(width = 26.dp, height = 17.dp),
+                modifier = Modifier.size(21.dp),
             )
             Spacer(Modifier.width(7.dp))
             Text(

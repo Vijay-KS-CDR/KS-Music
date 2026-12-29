@@ -1,5 +1,6 @@
 package com.music.ksmusic.ui.tv
 
+import androidx.compose.foundation.Image
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -559,14 +560,12 @@ private fun TvTopBar(
             .padding(top = 18.dp, start = 38.dp, end = 38.dp),
     ) {
         // The mark only, as the phone's Home heading shows it.
-        Icon(
+        Image(
             painter = painterResource(R.drawable.ic_logo),
             contentDescription = "KS Music",
-            tint = TvGlass.TextPrimary,
             modifier = Modifier
                 .align(Alignment.CenterStart)
-                .height(21.dp)
-                .aspectRatio(730f / 484f),
+                .size(24.dp),
         )
         TvAvatarButton(
             imageUrl = if (signedIn) avatarUrl else null,
@@ -657,20 +656,9 @@ private fun TvAvatarButton(
 /** The KS Music mark, for the few places that show the app itself. */
 @Composable
 fun TvAppMark(modifier: Modifier = Modifier, size: androidx.compose.ui.unit.Dp = 96.dp) {
-    Box(
-        modifier = modifier
-            .size(size)
-            .clip(androidx.compose.foundation.shape.RoundedCornerShape(size * 0.225f))
-            .background(
-                Brush.linearGradient(listOf(Color(0xFFFF5468), Color(0xFFE3173A))),
-            ),
-        contentAlignment = Alignment.Center,
-    ) {
-        Icon(
-            painter = painterResource(R.drawable.ic_logo),
-            contentDescription = "KS Music",
-            tint = Color.White,
-            modifier = Modifier.size(size * 0.52f),
-        )
-    }
+    Image(
+        painter = painterResource(R.drawable.ic_logo),
+        contentDescription = "KS Music",
+        modifier = modifier.size(size),
+    )
 }
