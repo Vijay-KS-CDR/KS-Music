@@ -13,10 +13,10 @@ import (
 
 	"github.com/gorilla/websocket"
 
-	"github.com/KabirSinghBhatia/BitChord/backend/clock"
-	"github.com/KabirSinghBhatia/BitChord/backend/config"
-	"github.com/KabirSinghBhatia/BitChord/backend/presence"
-	"github.com/KabirSinghBhatia/BitChord/backend/protocol"
+	"github.com/Vijay-KS-CDR/KS-Music/backend/clock"
+	"github.com/Vijay-KS-CDR/KS-Music/backend/config"
+	"github.com/Vijay-KS-CDR/KS-Music/backend/presence"
+	"github.com/Vijay-KS-CDR/KS-Music/backend/protocol"
 )
 
 func setupTestServer() *httptest.Server {
@@ -504,7 +504,7 @@ func TestInviteLanding(t *testing.T) {
 	_, _ = buf.ReadFrom(resActive.Body)
 	content := buf.String()
 
-	expectedDeepLinkPrefix := "bitchord://party/" + code
+	expectedDeepLinkPrefix := "ksmusic://party/" + code
 	if !strings.Contains(content, expectedDeepLinkPrefix) {
 		t.Errorf("Expected HTML content to contain deep link %s", expectedDeepLinkPrefix)
 	}
