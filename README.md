@@ -14,16 +14,10 @@
 [![Latest release](https://img.shields.io/github/v/release/Vijay-KS-CDR/KS-Music?style=for-the-badge&labelColor=0d1117)](https://github.com/Vijay-KS-CDR/KS-Music/releases)
 [![License](https://img.shields.io/github/license/Vijay-KS-CDR/KS-Music?style=for-the-badge&labelColor=0d1117)](https://github.com/Vijay-KS-CDR/KS-Music/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/Vijay-KS-CDR/KS-Music/total?style=for-the-badge&labelColor=0d1117)](https://github.com/Vijay-KS-CDR/KS-Music/releases)
-[![Listening now](https://api.ksmusic.kushagrasingh.in/api/stats/live/badge.svg)](https://api.ksmusic.kushagrasingh.in/api/stats/live)
 
 <br/>
 
-[**Download**](#download) · [**Features**](#features) · [**Contributing**](#contributing) · [**Support**](#support) · [**Disclaimer**](#disclaimer)
-
-<br/>
-
-<a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="Featured on FMHY" height="55"/></a>
-<a href="https://trendshift.io/repositories/177639?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-177639" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/177639" alt="Vijay-KS-CDR%2FKS-Music | Trendshift" width="250" height="55"/></a>
+[**Download**](#download) · [**Features**](#features) · [**Disclaimer**](#disclaimer) · [**License**](#license)
 
 </div>
 
@@ -93,43 +87,6 @@
 <a href="https://github.com/Vijay-KS-CDR/KS-Music/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
 
 Grab the latest signed APK from the [Releases](https://github.com/Vijay-KS-CDR/KS-Music/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
-
-On Windows, macOS, Linux or the web? Get **[KS Music for PC](https://github.com/Vijay-KS-CDR/KS-Music-PC)**.
-
-
-</div>
-
----
-
-<div align="center">
-
-<h1><a id="contributing"></a>Contributing</h1>
-
-We welcome contributions to KS Music! Please review our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a Pull Request.
-
-[**Contributing Guide**](CONTRIBUTING.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md) · [**Maintainers**](MAINTAINERS.md) · [**Additional Docs**](ADDITIONAL.md)
-
-### Thanks to all contributors ❤
-
-<a href="https://github.com/Vijay-KS-CDR/KS-Music/graphs/contributors">
-  <img src="https://raw.githubusercontent.com/Vijay-KS-CDR/KS-Music/contributors/contributors.svg" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<h1><a id="support"></a>Support</h1>
-
-KS Music is free and always will be — if it's earned a spot in your rotation, you can chip in here:
-
-<a href="https://ko-fi.com/kushagrasinghx" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/kofi-singular-alt/cozy.svg" alt="Support me on Ko-fi" height="55"/></a>
-<a href="https://paypal.me/kuxhagrasingh" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/paypal-plural/cozy.svg" alt="Support us on PayPal" height="55"/></a>
-
-<br/>
-<img src="upi_support.jpg" alt="UPI Support" width="250" />
 
 </div>
 
